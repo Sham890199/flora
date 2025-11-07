@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In</title>
+  <style>
+
+    /* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background styling */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(https://img.freepik.com/premium-photo/pink-rose-petals-abstract-blur-romance-background-soft-pink-pastels-background_174431-560.jpg?w=2000);
+}
+
+/* Sign-in form container */
+.container {
+  background: rgb(247, 185, 206);
+  padding: 2.5rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 350px;
+}
+
+/* Form header */
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+/* Input group styling */
+.input-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #768591;
+  outline: none;
+}
+
+/* Button styling */
+.btn {
+  width: 100%;
+  padding: 0.75rem;
+  background: #ff63ac;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+
+}
+
+.btn:hover {
+  background: linear-gradient(rgb(253, 161, 177)
+  );
+}
+
+/* Sign up link text */
+.signup-text {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.signup-text a {
+  color: #f52d80;
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <form class="signin-form">
+      <h2 style="font-family: cursive;font-size: 3vw;">Sign In</h2>
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password" required />
+      </div>
+
+      <button type="submit" class="btn">Sign In</button>
+
+      <p style="text-align: center;" class="forgot"><br>
+        <a href="#">Forgot your password?</a>
+      </p>
+
+      <p style="font-family: 'Times New Roman', Times, serif;"   class="signup-text">
+        Already have an account? <a href="login.html">login</a>
+      </p>
+    </form>
+  </div>
+</body>
+</html>
